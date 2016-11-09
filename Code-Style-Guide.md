@@ -17,7 +17,7 @@ Please follow those rules when writing code for Sfall.
 
 ## Inline ASM
 - Try to avoid writing complex ASM code (code with any condition, loop, etc.). If you want to use Engine functions, add/use Wrappers and then write all your logic in human-friendly C++ language.
-- Place semicolon at the end of operators.
+- Don't mix up code with and without semicolons at the end of lines. Be consistent.
 - Never use numeric literals for known addresses! Add/use constants. 
 
 ## Misc
