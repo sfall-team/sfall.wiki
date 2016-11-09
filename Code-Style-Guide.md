@@ -3,6 +3,11 @@ Please follow those rules when writing code for Sfall.
 ## Indentation
 - Use tabs for indentation. Recommended tab length in your editor is 4 characters.
 
+## Naming
+- Use PascalCase (with all capital letters) for all namespaces, classes, structs and non-member functions.
+- Use camelCase for all variables and all member functions.
+- Prefix all private/protected class members with underscore.
+
 ## Brackets
 - Place opening brackets always on the same line, except for namespace brackets.
 - Avoid writing control blocks without brackets.
