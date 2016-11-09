@@ -11,8 +11,15 @@ Please follow those rules when writing code for Sfall.
 - Always put spaces after control flow operators like _if_, _for_, _while_, etc.
 - Put spaces around binary operators like _*_, _+_, etc.
 
+## Empty lines
+- Put 1 empty line between each function, class or class member declaration.
+
 ## Inline ASM
 - Try to avoid writing complex ASM code (code with any condition, loop, etc.). If you want to use Engine functions, add/use Wrappers and then write all your logic in human-friendly C++ language.
 - Place semicolon at the end of operators.
 - Never use numeric literals for known addresses! Add/use constants. 
 
+## Misc
+- Avoid writing code in C-style, like using sizeof/memset/etc when working with arrays (use std containers).
+- Use nullptr instead of NULL constant.
+- Try using std::string for strings when you need to copy, store, modify strings, etc.
