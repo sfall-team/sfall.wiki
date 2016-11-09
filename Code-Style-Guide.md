@@ -21,6 +21,7 @@ Please follow those rules when writing code for Sfall.
 - Never use numeric literals for known addresses! Add/use constants. 
 
 ## Misc
+- Write positive condition branches first. For example, instead of `if (x < 0) return;` write `if (x >= 0) {`.
 - Avoid writing code in C-style, like using sizeof/memset/etc when working with arrays (use std containers).
 - Use nullptr instead of NULL constant.
 - Try using std::string for strings when you need to copy, store, modify strings, etc.
