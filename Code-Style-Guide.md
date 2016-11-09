@@ -10,6 +10,7 @@ Please follow those rules when writing code for Sfall.
 ## Spaces
 - Always put spaces after control flow operators like _if_, _for_, _while_, etc.
 - Put spaces around binary operators like _*_, _+_, etc.
+- Put space after comma (_,_) in argument lists, etc.
 
 ## Empty lines
 - Put 1 empty line between each function, class or class member declaration.
