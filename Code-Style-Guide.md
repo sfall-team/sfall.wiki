@@ -4,12 +4,13 @@ Please follow those rules when writing code for Sfall.
 - Use tabs for indentation. Recommended tab length in your editor is 4 characters.
 
 ## Naming
-- Use PascalCase (with all capital letters) for all namespaces, classes, structs, non-member functions and global variables.
+- Use PascalCase (with all capital letters) for all namespaces, classes, structs, non-member functions.
 - Exceptions to above rule
   - Engine function wrappers should be named exactly like original source (and most FO functions use snake_case);
-  - Opcode handlers (references in Opcode table) may be called in the same style as SSL scripting function they implement (like `op_register_hook`).
-- Use camelCase for local variables and all member functions.
+  - Scripting function handlers may be called in the same style as SSL scripting function they implement (like `sf_register_hook`).
+- Use camelCase for variables and member functions.
 - Prefix all private/protected class members with underscore.
+- Don't use names that start with and underscore followed by an uppercase letter or names that have to adjacent underscores. Those are reserved names by the C++ standard.
 
 ## Brackets
 - Place opening brackets always on the same line, except for namespace brackets.
