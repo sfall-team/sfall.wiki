@@ -35,3 +35,4 @@ Please follow those rules when writing code for Sfall.
 - Use nullptr instead of NULL constant.
 - Try using std::string for strings when you need to copy, store, modify strings, etc.
 - Never use new/delete operators. Use _unique_ptr_ to handle lifetime of objects on heap.
+- Avoid global variables, if possible. Use singleton classes or functions instead.
