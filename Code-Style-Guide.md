@@ -4,7 +4,8 @@ Please follow those rules when writing code for Sfall.
 - Use tabs for indentation. Recommended tab length in your editor is 4 characters.
 
 ## Naming
-- Use PascalCase (with all capital letters) for all namespaces, classes, structs, non-member functions.
+- Use all lowercase letters for namespace names.
+- Use PascalCase (with all capital letters) for all user-defined types (classes, structs, enums, typedefs, etc.) and non-member functions.
 - Exceptions to above rule
   - Engine function wrappers should be named exactly like original source (and most FO functions use snake_case);
   - Scripting function handlers may be called in the same style as SSL scripting function they implement (like `sf_register_hook`).
