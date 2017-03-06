@@ -11,7 +11,7 @@ What if you want some engine feature? First make sure this is impossible to achi
 
 ## Sending code
 
-Remember, this is an open source project, so the **best** way to make sure feature you want gets implemented is to do it yourself! Also, there are a quite a few issues already awaiting to be implemented. So you if you don't want specific feature but want to help out - feel free to grab some issue and implement/fix it!
+Remember, this is an open source project, so the **best** way to get the feature you want is to do it yourself! Also, there are a quite a few issues already awaiting to be implemented. So you if you don't want specific feature but want to help out - feel free to grab some issue and implement/fix it!
 
 The preferred way to contribute code is to create standard github pull requests. Make sure to choose the correct branch to start your changes from and to send your PR to:
 
