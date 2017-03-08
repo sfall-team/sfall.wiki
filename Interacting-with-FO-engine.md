@@ -1,17 +1,15 @@
-# Interacting with FO engine
-
-## Inline assembly
+# Inline assembly
 
 It is discouraged to use inline assembly (__asm {} blocks) for any kind of logic, but legacy sfall code already contains a lot of those, so the following tips may be helpful.
 When writing inline assembly, please follow these guidelines to properly interact with engine.
 
-### Variables
+## Variables
 
 Use `FO_VAR_*` macro constants instead of `fo::var::*`! This is related to how Visual C++ compiler treats your statements. Example:
 `mov eax, [FO_VAR_dude_obj + 0x64]` - because `FO_VAR_*` are preprocessor macros, they will be simply replaced with a numeric literal and your code will compile as expected.
 `mov eax, [fo::var::dude_obj + 0x64]` - in this case `dude_obj` is a constant reference variable (basically a pointer) and has it's own address, so the compiler will generate the wrong code (getting address of the pointer variable itself and then adding 0x64 to it).
 
-### Enums
+## Enums
 
 Inline assembly doesn't play very nice with enums. In particular it doesn't understand enums in namespaces.
 `mov eax, fo::STAT_gender` - will not work, compile error.
