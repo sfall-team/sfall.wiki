@@ -1,5 +1,3 @@
-# How to contribute
-
 You can help this project by creating issues, commenting, reviewing code or sending your code changes.
 
 
