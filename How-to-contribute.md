@@ -13,7 +13,7 @@ Remember, this is an open source project, so the **best** way to get the feature
 
 The preferred way to contribute code is to create standard GitHub pull requests. Make sure to choose the correct branch to start your changes from and to send your PR to:
 
-* **develop** - this is the most recent branch of sfall being developed. It has considerably different code/file structure from older 3.x codebase, but this is the branch for all future improvements. So we encourage to use this branch for all your Pull Requests by default.
-* **3.8-maintenance** - this branch is for the old 3.8.* versions. Starting from June 10th 2018, this branch will be moved into "pure maintenance" mode, which means there will only be bug fixes for the existing code. All Pull Requests about new engine bug fixes, features, and script functions should use **develop** branch instead.
+* **develop** - this is the most recent branch of sfall being developed. It has considerably different code/file structure from older 3.x codebase, but this is the branch for all future improvements. So we encourage to use this branch for all your pull requests by default.
+* **3.8-maintenance** - this branch is for the old 3.8.* versions. Starting from June 2018, this branch is moved into "pure maintenance" mode. All pull requests about new engine bug fixes, features, and script functions should use **develop** branch instead.
 
 While you can of course send pull requests to **master** branch as usual, it might be less efficient because master branch only contains latest stable version of code, which may be quite different from develop (thus, someone will have to manually resolve all possible conflicts).
